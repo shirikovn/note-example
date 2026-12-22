@@ -169,7 +169,6 @@ $$
 Упрощённая версия PPO (без взятия минимума, чтоб текли нужные градиенты, а не занулялись):
 
 $$
-\begin{aligned}
 \rho_t(\theta) &= \frac{\pi_\theta(a_t\mid s_t)}{\pi_{\mathrm{old}}(a_t\mid s_t)} \\
 L(\theta) &=
 \mathbb E_{s_0\sim\mathcal D}
@@ -178,7 +177,6 @@ L(\theta) &=
 \operatorname{clip}\bigl(\rho_t(\theta),1-\varepsilon_l,1+\varepsilon_h\bigr)
 \hat A(s_t,a_t)\Biggr] \\
 \hat A(s_t,a_t) &= \sum_{k=t}^{|a|-1} r_k - V_\psi(s_t)
-\end{aligned}
 $$
 
 Оставшиеся проблемы: $V$-функция, по сути, это средняя награда из этого состояния.
@@ -209,14 +207,12 @@ $$
 $$
 
 $$
-\begin{aligned}
 \rho_{ij}(\theta) &=
 \left(\frac{\pi_\theta(a_{ij}\mid s_i)}{\pi_{\mathrm{old}}(a_{ij}\mid s_i)}\right)^{1/|a_{ij}|} \\
 L(\theta) &= \frac1m \sum_{i=1}^m \frac1n \sum_{j=1}^n
 \operatorname{clip}\bigl(\rho_{ij}(\theta),1-\varepsilon_l,1+\varepsilon_h\bigr)
 \bigl[r_\phi(s_i,a_{ij})-\hat V(s_i)\bigr] \\
 \hat V(s_i) &= \frac1n \sum_{j=1}^n r_\phi(s_i,a_{ij})
-\end{aligned}
 $$
 
 > Идея с моделью пользователя — это только зарождающаяся концепция
