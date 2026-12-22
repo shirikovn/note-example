@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-labelledby="title desc">
+  <title id="title">Прямая оптимизация предпочтений</title>
+  <desc id="desc">В RLHF на предпочтениях обучают модель награды, которая оценивает ответы языковой модели. В DPO языковую модель обучают напрямую на предпочтениях.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#263b43"/></marker>
+    <g id="pair" text-anchor="middle">
+      <text y="-69" font-size="15">s: “write me a poem about</text>
+      <text y="-50" font-size="15">the history of jazz”</text>
+      <g stroke="#263b43" stroke-width="3" stroke-linejoin="round">
+        <path fill="white" d="M-76 29V-16Q-76-23-69-23H-20Q-13-23-13-16V12Q-13 19-20 19H-63Z"/>
+        <path fill="white" d="M13 29V-16Q13-23 20-23H69Q76-23 76-16V12Q76 19 69 19H26Z"/>
+        <path d="M-65-11h41m-41 10h41m-41 10h20M24-11h41M24-1h41M24 9h20"/>
+      </g>
+      <circle cx="-74" cy="-23" r="14" fill="#ffcf59"/>
+      <path d="m-81-23 5 5 9-11" fill="none" stroke="#664400" stroke-width="3"/>
+      <text y="6" font-size="22">≻</text>
+      <text x="-30" y="12" font-size="16">a<tspan dy="3" font-size="12">w</tspan></text>
+      <text x="58" y="12" font-size="16">a<tspan dy="3" font-size="12">l</tspan></text>
+      <text y="58">preference data</text>
+    </g>
+    <g id="fit" text-anchor="middle">
+      <path d="M-40 0H40" stroke="#263b43" stroke-width="3" marker-end="url(#arrow)"/>
+      <text y="82" fill="#176960" font-weight="bold">maximum</text>
+      <text y="104" fill="#176960" font-weight="bold">likelihood</text>
+    </g>
+  </defs>
+  <rect width="1200" height="344" rx="18" fill="#fff"/>
+  <g font-family="Arial, sans-serif" fill="#193c39">
+    <text x="24" y="42" font-size="32" font-weight="bold">Прямая оптимизация предпочтений</text>
+    <rect x="12" y="64" width="704" height="268" rx="24" fill="#f6e9ed"/>
+    <rect x="728" y="64" width="460" height="268" rx="24" fill="#e4f3f4"/>
+    <g font-size="21" font-weight="bold" text-anchor="middle">
+      <text x="364" y="99">Reinforcement Learning from Human Feedback (RLHF)</text>
+      <text x="958" y="99">Direct Preference Optimization (DPO)</text>
+    </g>
+    <g fill="#263b43" font-size="18" text-anchor="middle">
+      <use href="#pair" x="115" y="209"/>
+      <use href="#fit" x="249" y="209"/>
+      <use href="#pair" x="831" y="209"/>
+      <use href="#fit" x="970" y="209"/>
+      <g stroke-width="1.5">
+        <rect x="305" y="183" width="145" height="52" rx="13" fill="#fff" stroke="#bd879c"/>
+        <rect x="579" y="183" width="116" height="52" rx="13" fill="#fff" stroke="#bd879c"/>
+        <rect x="1030" y="183" width="136" height="52" rx="13" fill="#fff" stroke="#66a5a4"/>
+      </g>
+      <text x="377" y="215">reward model</text>
+      <text x="637" y="215">LM policy</text>
+      <text x="1098" y="215">final LM</text>
+      <path d="M461 197Q515 134 568 197" stroke="#263b43" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+      <path d="M568 221Q515 284 461 221" stroke="#263b43" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+      <text x="515" y="152">label rewards</text>
+      <text x="515" y="275">sample completions</text>
+      <text x="515" y="313" fill="#953a2d" font-weight="bold">reinforcement learning</text>
+    </g>
+  </g>
+</svg>
